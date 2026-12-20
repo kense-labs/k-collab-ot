@@ -11,5 +11,10 @@ fn main() {
     let bad = collab_ot::transform_edit(5, 3, 1, 5, 4, 1);
     assert(!bad.ok && bad.rc == 2);
     assert(collab_ot::ot_diagnostic(bad.rc) == "duplicate_site_ids_in_ot");
+
+    let b1 = collab_ot::transform_edit(-1, 3, 1, 5, 4, 2);
+    assert(!b1.ok && b1.rc == 1);
+    assert(collab_ot::ot_diagnostic(0) == "ok");
+    assert(collab_ot::ot_diagnostic(1) == "invalid_edit_position_or_length");
     print("E2E OK");
 }
