@@ -1,0 +1,8 @@
+{
+  "scope": "并发协同编辑操作变换 (OT) 插入-插入转换引擎，按站点 ID 确定性打破同位冲突，严格满足 TP1 收敛不变量。",
+  "domain": "两名成员并发插入位置与站点优先级共 16 组 OT 变换与收敛验证。",
+  "mutant": [
+    "    if op_pos > other_pos || (op_pos == other_pos && site_a > site_b) {",
+    "    if op_pos > other_pos {"
+  ]
+}
