@@ -1,6 +1,6 @@
 # k-collab-ot
 
-K1919 · 操作变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1919 · 操作变换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 并发协同编辑操作变换 (OT) 插入-插入转换引擎，按站点 ID 确定性打破同位冲突，严格满足 TP1 收敛不变量。
 
@@ -11,7 +11,7 @@ K1919 · 操作变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_ot;`：
 
 ```sh
-k add kense-labs/k-collab-ot --version "^0.1.0"
+k add kense-labs/k-collab-ot --version "^0.1.1"
 k lock
 k audit
 ```
