@@ -1,7 +1,7 @@
 namespace collab_ot;
 
 import std;
-import .internal.core;
+import .internal.collab_ot_core;
 
 struct OtTransformed {
     ok:      bool = false,
@@ -17,7 +17,7 @@ fn ot_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn transform_edit(op_pos: i64, op_len: i64, site_a: i64, other_pos: i64, other_len: i64, site_b: i64) -> OtTransformed {
-    if !core::valid_op(op_pos, op_len) || !core::valid_op(other_pos, other_len) {
+    if !collab_ot_core::valid_op(op_pos, op_len) || !collab_ot_core::valid_op(other_pos, other_len) {
         return OtTransformed { ok: false, rc: 1, .. };
     }
     if site_a <= 0 || site_b <= 0 || site_a == site_b {
